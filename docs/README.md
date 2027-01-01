@@ -18,7 +18,7 @@ Three.js preview for inspecting it. Nothing here touches the portfolio website. 
 | `preview/` | Standalone viewer (`index.html`, `main.js`, `style.css`, `assets/vendor/three` = Three.js r170, vendored) |
 | `serve.mjs` | Zero-dependency local server, bound to 127.0.0.1 |
 | `tools/` | Dev-only Node tooling: GLB validation, browser QA, contact sheets, Three.js vendoring |
-| `reference/robot-reference.jpg` | Copy of the supplied reference image (the original in Downloads is untouched) |
+| Reference image | Not redistributed with this portfolio adaptation. |
 | `QA_CHECKLIST.md` | What was tested, how, and the results |
 
 ## Open the preview
