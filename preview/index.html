@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Robot mascot studio preview</title>
-  <meta name="robots" content="noindex">
+  <meta name="description" content="Interactive 3D robot mascot portfolio adaptation by Shubham Kadam.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='5' width='28' height='22' rx='10' fill='%23eee8dc'/%3E%3Crect x='6' y='9' width='20' height='14' rx='6' fill='%23111' stroke='%23d0844f'/%3E%3Ccircle cx='12' cy='15' r='2.6' fill='none' stroke='%23ffb04a' stroke-width='1.6'/%3E%3Ccircle cx='20' cy='15' r='2.6' fill='none' stroke='%23ffb04a' stroke-width='1.6'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,7 +23,7 @@
   <main class="studio">
     <header class="masthead">
       <h1>Robot mascot</h1>
-      <p>Studio preview of <code>export/robot_mascot.glb</code></p>
+      <p>Portfolio adaptation by <strong>Shubham Kadam</strong></p>
     </header>
 
     <button class="details-toggle" type="button" aria-expanded="false" aria-controls="details" id="detailsToggle">
@@ -55,7 +55,9 @@
     </div>
 
     <div class="error" id="error" role="alert" hidden>
-      <h2>The model didn't load</h2>
+      <h2>Static preview</h2>
+      <img src="../renders/front.png" alt="Front view of the robot mascot" class="fallback-render">
+      <p><a href="../renders/contact-sheet.png" target="_blank" rel="noopener">View the render gallery</a> · <a href="../export/robot_mascot.glb" download>Download 3D model</a></p>
       <p id="errorText"></p>
       <ol id="errorSteps"></ol>
       <button type="button" id="retry">Try again</button>
@@ -97,7 +99,7 @@
     </nav>
   </main>
   <script type="module" src="./main.js"></script>
-  <footer style="padding: 12px; text-align: center; color: inherit; font-size: 12px;">
+  <footer class="credit-footer">
     Portfolio adaptation by <a href="https://github.com/itsshubhamk01">Shubham Kadam</a> ·
     Original asset: Abtahi Islam · <a href="../LICENSE">MIT License</a>
   </footer>
