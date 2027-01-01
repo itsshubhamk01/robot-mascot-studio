@@ -320,3 +320,9 @@ button:focus-visible,
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0.01ms !important; }
 }
+
+/* Portfolio presentation and fallback for browsers without WebGL. */
+.credit-footer { padding:12px; text-align:center; color:var(--ivory-dim); font-size:12px; }
+.credit-footer a, .error a { color:var(--copper-hi); }
+.error { max-height:calc(100dvh - 120px); overflow:auto; }
+.fallback-render { display:block; width:100%; max-height:32dvh; object-fit:contain; margin:0 auto 10px; border-radius:10px; }
