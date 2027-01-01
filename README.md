@@ -256,14 +256,12 @@ All clips run at 30 fps and start and end on the idle pose, so they cross-fade c
 </details>
 
 <details>
-<summary><b>🗂️ Full contact sheet and design reference</b></summary>
+<summary><b>🗂️ Full contact sheet</b></summary>
 <br>
 <div align="center">
 <img src="renders/contact-sheet.png" alt="Contact sheet of all Blender renders" width="100%">
 <br><sub>All 15 Cycles renders</sub>
-<br><br>
-<img src="reference/robot-reference.jpg" alt="Design reference image" width="40%">
-<br><sub>Original design reference</sub>
+
 </div>
 </details>
 
@@ -341,9 +339,7 @@ robot-mascot-studio/
 │   └── vendor-three.mjs          ← copies Three.js modules into preview/
 ├── 🖼️ renders/
 │   ├── *.png                     ← 15 Cycles renders + contact-sheet.png
-│   └── viewer/                   ← browser screenshots + qa-report.json
-└── 🎨 reference/
-    └── robot-reference.jpg       ← design reference image
+    └── viewer/                   ← browser screenshots + qa-report.json
 ```
 
 ---
@@ -362,8 +358,8 @@ robot-mascot-studio/
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/Abtahi360/Premium-cute-robot-mascot-3D-character.git
-cd Premium-cute-robot-mascot-3D-character
+git clone https://github.com/itsshubhamk01/robot-mascot-studio.git
+cd robot-mascot-studio
 ```
 
 ### 2️⃣ Start the viewer
@@ -478,5 +474,7 @@ own [MIT License](preview/assets/vendor/three/LICENSE).
 
 Robot Mascot Studio was originally created by Abtahi Islam. The original MIT
 copyright notice remains intact in [LICENSE](LICENSE). Three.js retains its own
-MIT notice. The browser showcase is a portfolio adaptation, not a claim of original model authorship.
+MIT notice. The browser showcase is a portfolio adaptation, not a claim of original model authorship. The original external reference image is not included because its separate redistribution permission was not established. The original QA checklist describes the upstream tests; this deployment includes a static render fallback for browsers that cannot initialize WebGL.
+
+Upstream: [Abtahi Islam / Robot Mascot Studio](https://github.com/Abtahi360/Premium-cute-robot-mascot-3D-character).
 
