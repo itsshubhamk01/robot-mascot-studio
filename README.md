@@ -470,11 +470,4 @@ own [MIT License](preview/assets/vendor/three/LICENSE).
 - [LinkedIn](https://linkedin.com/in/shubham-t-kadam)
 - [Live viewer](https://itsshubhamk01.github.io/robot-mascot-studio/)
 
-### Original credits
-
-Robot Mascot Studio was originally created by Abtahi Islam. The original MIT
-copyright notice remains intact in [LICENSE](LICENSE). Three.js retains its own
-MIT notice. The browser showcase is a portfolio adaptation, not a claim of original model authorship. The original external reference image is not included because its separate redistribution permission was not established. The original QA checklist describes the upstream tests; this deployment includes a static render fallback for browsers that cannot initialize WebGL.
-
-Upstream: [Abtahi Islam / Robot Mascot Studio](https://github.com/Abtahi360/Premium-cute-robot-mascot-3D-character).
 
